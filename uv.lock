@@ -1471,7 +1471,7 @@ wheels = [
 [[package]]
 name = "lino-unips"
 version = "1.0.0"
-source = { git = "https://github.com/meshroomHubWarehouse/LINO_UniPS.git?tag=weights-v1#a7e19700c3e7c1f0dac9eb78e4d03bcef55e1ff5" }
+source = { git = "https://github.com/meshroomHubWarehouse/LINO_UniPS.git?tag=v1.0.1#67630feaa70e83bb2b707cc65f2dc5620b4c3b40" }
 dependencies = [
     { name = "diffusers" },
     { name = "einops" },
@@ -1841,7 +1841,7 @@ wheels = [
 
 [[package]]
 name = "mrlinounips"
-version = "2.0.4"
+version = "2.0.5"
 source = { virtual = "." }
 dependencies = [
     { name = "lino-unips" },
@@ -1855,7 +1855,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "lino-unips", git = "https://github.com/meshroomHubWarehouse/LINO_UniPS.git?tag=weights-v1" },
+    { name = "lino-unips", git = "https://github.com/meshroomHubWarehouse/LINO_UniPS.git?tag=v1.0.1" },
     { name = "numpy", specifier = "<2" },
     { name = "psutil" },
     { name = "torch", specifier = ">=2.7,<2.8", index = "https://download.pytorch.org/whl/cu128" },

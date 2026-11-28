@@ -24,7 +24,7 @@ mrUniMSPS, mrLedGetter, through the shared `psCommon.py` layer), and its outputs
 - **Python** 3.10 or newer
 
 All Python dependencies are declared in [`pyproject.toml`](pyproject.toml) and locked in [`uv.lock`](uv.lock): PyTorch 2.7 (CUDA 12.8) and `lino-unips`, pinned to the
-`weights-v1` tag of [meshroomHubWarehouse/LINO_UniPS](https://github.com/meshroomHubWarehouse/LINO_UniPS), a fork of
+`v1.0.1` tag of [meshroomHubWarehouse/LINO_UniPS](https://github.com/meshroomHubWarehouse/LINO_UniPS), a fork of
 [houyuanchen111/LINO_UniPS](https://github.com/houyuanchen111/LINO_UniPS).
 
 ---

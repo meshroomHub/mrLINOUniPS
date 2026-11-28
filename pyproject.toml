@@ -1,6 +1,6 @@
 [project]
 name = "mrLINOUniPS"
-version = "2.0.4"
+version = "2.0.5"
 description = "Meshroom plugin for LINO universal photometric stereo."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -23,7 +23,7 @@ package = false
 [tool.uv.sources]
 torch = { index = "pytorch-cu128" }
 torchvision = { index = "pytorch-cu128" }
-lino-unips = { git = "https://github.com/meshroomHubWarehouse/LINO_UniPS.git", tag = "weights-v1" }
+lino-unips = { git = "https://github.com/meshroomHubWarehouse/LINO_UniPS.git", tag = "v1.0.1" }
 
 [[tool.uv.index]]
 name = "pytorch-cu128"
