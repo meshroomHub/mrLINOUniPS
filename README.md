@@ -72,8 +72,9 @@ On Windows (PowerShell): `$env:UV_PROJECT_ENVIRONMENT = "venv"; uv sync`, then
 
 ## Pipeline template
 
-`meshroom/universalPhotometricStereoLinounips.mgt` (*File > New Pipeline > Universal Photometric Stereo Linounips*) runs the structure-from-motion of AliceVision, segments the
-object with SAM 3, exports the undistorted images and estimates the normals with `LINOUniPS`.
+`meshroom/universalPhotometricStereoLinounips.mgt` (*File > New Pipeline > Universal Photometric Stereo Linounips*) runs
+the structure-from-motion of AliceVision, segments the object with SAM 3, exports the undistorted images and estimates
+the normals with `LINOUniPS`.
 
 It needs [mrSegmentation](https://github.com/meshroomHub/mrSegmentation) (node `ImageSegmentationSam3`), not in the plugin
 registry yet: install it by hand.
@@ -228,7 +229,7 @@ The node searches for `lino.pth` (and `lino_pbr.pth`) in this order, unless `mod
 ```
 mrLINOUniPS/
 ├── meshroom/
-│   ├── universalPhotometricStereoLinounips.mgt              # Pipeline template
+│   ├── universalPhotometricStereoLinounips.mgt  # Pipeline template
 │   └── LINOUniPS/
 │       ├── __init__.py
 │       ├── LINOUniPS.py           # Meshroom node definition
