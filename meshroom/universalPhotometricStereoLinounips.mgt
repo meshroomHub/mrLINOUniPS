@@ -27,7 +27,7 @@
             "nodeType": "CameraInit",
             "position": [
                 0,
-                0
+                160
             ],
             "inputs": {},
             "internalInputs": {
@@ -38,8 +38,8 @@
         "ExportImages_1": {
             "nodeType": "ExportImages",
             "position": [
-                1980,
-                0
+                1800,
+                125
             ],
             "inputs": {
                 "input": "{IntrinsicsTransforming_1.input}",
@@ -58,7 +58,7 @@
         "FeatureExtraction_1": {
             "nodeType": "FeatureExtraction",
             "position": [
-                660,
+                600,
                 0
             ],
             "inputs": {
@@ -73,8 +73,8 @@
         "FeatureExtraction_2": {
             "nodeType": "FeatureExtraction",
             "position": [
-                440,
-                320
+                600,
+                160
             ],
             "inputs": {
                 "input": "{SfMFilter_1.outputSfMData_selected}",
@@ -90,8 +90,8 @@
         "FeatureMatching_1": {
             "nodeType": "FeatureMatching",
             "position": [
-                1100,
-                0
+                1000,
+                150
             ],
             "inputs": {
                 "input": "{ImageMatching_1.input}",
@@ -110,8 +110,8 @@
         "ImageMatching_1": {
             "nodeType": "ImageMatching",
             "position": [
-                880,
-                0
+                800,
+                150
             ],
             "inputs": {
                 "input": "{FeatureExtraction_1.input}",
@@ -128,7 +128,7 @@
         "ImageSegmentationSam3_1": {
             "nodeType": "ImageSegmentationSam3",
             "position": [
-                440,
+                400,
                 0
             ],
             "inputs": {
@@ -145,8 +145,8 @@
         "IntrinsicsTransforming_1": {
             "nodeType": "IntrinsicsTransforming",
             "position": [
-                1760,
-                0
+                1600,
+                195
             ],
             "inputs": {
                 "input": "{SfMTransfer_1.output}"
@@ -160,8 +160,8 @@
         "LINOUniPS_1": {
             "nodeType": "LINOUniPS",
             "position": [
-                2200,
-                0
+                2000,
+                125
             ],
             "inputs": {
                 "inputSfm": "{ExportImages_1.outputSfMData}",
@@ -177,8 +177,8 @@
         "SfMFilter_1": {
             "nodeType": "SfMFilter",
             "position": [
-                220,
-                0
+                200,
+                160
             ],
             "inputs": {
                 "inputFile": "{CameraInit_1.output}",
@@ -192,8 +192,8 @@
         "SfMTransfer_1": {
             "nodeType": "SfMTransfer",
             "position": [
-                1540,
-                0
+                1400,
+                195
             ],
             "inputs": {
                 "input": "{SfMFilter_1.inputFile}",
@@ -208,8 +208,8 @@
         "StructureFromMotion_1": {
             "nodeType": "StructureFromMotion",
             "position": [
-                1320,
-                0
+                1200,
+                150
             ],
             "inputs": {
                 "input": "{FeatureMatching_1.input}",
